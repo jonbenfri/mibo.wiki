@@ -1,5 +1,3 @@
-# Notes
-
 * Update node/npm to latest versions:
   * `sudo su # switch to root user on Debian`
   * `curl -sL https://deb.nodesource.com/setup_11.x | bash -`
