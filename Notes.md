@@ -10,7 +10,7 @@
   * `curl -sL https://deb.nodesource.com/setup_11.x | bash -`
   * `apt-get install -y nodejs`
   * `exit # go back to non-root user`
-  * `npm install -g npm`
+  * `sudo npm install -g npm` # Global update of npm version
   * `npm -v # >=6.9.0`
   * `node -v # >=10.15.3`
   * See [Installation instructions for other distros](https://github.com/nodesource/distributions#installation-instructions)
